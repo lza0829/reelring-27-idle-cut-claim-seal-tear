@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 运行时数据库（docker 挂载到 ./data）
+/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Node / 前端
+node_modules/
+dist/
